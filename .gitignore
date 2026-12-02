@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+*.xlsx
+*.xls
+*.zip
+*.csv
+千牛聊天记录_*.json
+千牛聊天记录_*/
